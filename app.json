@@ -1,18 +1,20 @@
 {
   "expo": {
-    "name": "oneuldo",
+    "name": "오늘도",
     "slug": "oneuldo",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
+    "userInterfaceStyle": "automatic",
+    "scheme": "oneuldo",
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.oneuldo.app"
     },
     "android": {
       "adaptiveIcon": {
@@ -21,10 +23,33 @@
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
-      "predictiveBackGestureEnabled": false
+      "package": "com.oneuldo.app"
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-router",
+      "./plugins/withIOSWidget",
+      [
+        "react-native-android-widget",
+        {
+          "widgets": [
+            {
+              "name": "HabitWidget",
+              "label": "오늘도 습관",
+              "minWidth": "320dp",
+              "minHeight": "120dp",
+              "description": "오늘의 습관 체크리스트",
+              "previewImage": "./assets/icon.png",
+              "resizeMode": "vertical",
+              "widgetFeatures": "reconfigurable",
+              "targetCellWidth": 4,
+              "targetCellHeight": 2
+            }
+          ]
+        }
+      ]
+    ]
   }
 }

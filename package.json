@@ -1,7 +1,7 @@
 {
   "name": "oneuldo",
   "version": "1.0.0",
-  "main": "index.ts",
+  "main": "expo-router/entry",
   "scripts": {
     "start": "expo start",
     "android": "expo start --android",
@@ -9,14 +9,27 @@
     "web": "expo start --web"
   },
   "dependencies": {
-    "expo": "55.0.10-canary-20260327-0789fbc",
-    "expo-status-bar": "55.0.5-canary-20260327-0789fbc",
-    "react": "19.2.0",
-    "react-native": "0.83.4"
+    "@react-native-async-storage/async-storage": "2.1.2",
+    "expo": "~52.0.46",
+    "expo-dev-client": "~5.0.20",
+    "expo-linking": "~7.0.5",
+    "expo-notifications": "~0.29.14",
+    "expo-router": "~4.0.19",
+    "expo-status-bar": "~2.0.1",
+    "react": "18.3.1",
+    "react-native": "0.76.9",
+    "react-native-android-widget": "^0.20.1",
+    "react-native-health": "^1.19.0",
+    "react-native-health-connect": "^3.5.0",
+    "react-native-reanimated": "~3.16.7",
+    "react-native-safe-area-context": "4.12.0",
+    "react-native-screens": "~4.4.0",
+    "zustand": "^5.0.12"
   },
   "devDependencies": {
-    "@types/react": "~19.2.2",
-    "typescript": "~5.9.2"
+    "@babel/core": "^7.25.2",
+    "@types/react": "~18.3.12",
+    "typescript": "^5.3.0"
   },
   "private": true
 }
